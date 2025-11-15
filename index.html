@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Monu Jatav — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="name">Monu Jatav</h1>
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Hi — I'm Monu</h2>
+        <p class="bio">Motivated CSE student focused on C++ problem solving, and Development, aiming to gain industry experience.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Contact Me</a>
+          <a class="btn outline" href="https://github.com/monujatav202425" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn outline" href="https://www.linkedin.com/in/monu-jatav-58205032b" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src='profile.jpg' alt='Monu Jatav' class='profile'/>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Tic Tac Toe (C++)</h3>
+          <p>A console based Tic Tac Toe game you can run on C++ compilers. Implements game logic, win checking and a simple loop-based UI.</p>
+          <p class="meta"><strong>Technologies:</strong> C++</p>
+        </article>
+
+        <article class="project">
+          <h3>Online Calculator</h3>
+          <p>A responsive calculator built with HTML, CSS and JavaScript that performs basic arithmetic operations and keyboard input support.</p>
+          <p class="meta"><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span> C </span><span> C++ </span><span> Python </span><span> HTML </span><span> CSS </span><span> JavaScript </span>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:monujatav202425@gmail.com">monujatav202425@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/monujatav202425" target="_blank" rel="noreferrer">github.com/monujatav202425</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/monu-jatav-58205032b" target="_blank" rel="noreferrer">Monu Jatav</a></p>
+      <form id="contactForm" onsubmit="return false;">
+        <label>Name<br><input id="name" placeholder="Your name"></label><br>
+        <label>Message<br><textarea id="message" placeholder="Hi Monu, ..."></textarea></label><br>
+        <button id="sendBtn" class="btn">Copy Email</button>
+        <small id="copyMsg" class="hint"></small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Monu Jatav — Built with HTML · CSS · JavaScript</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
